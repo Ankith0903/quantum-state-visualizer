@@ -1,0 +1,208 @@
+# ⚛️ Quantum State Visualizer
+
+An interactive educational application for exploring **single-qubit quantum states**, quantum gates, measurement probabilities, and the Bloch sphere.
+
+Built using Python, NumPy, Matplotlib, and Streamlit.
+
+> **Note:** This project performs classical simulations of quantum systems. It does not execute circuits on real quantum hardware.
+
+## ✨ Features
+
+- **Qubit State Configuration:** Adjust the real and imaginary components of the complex amplitudes α and β.
+- **State Presets:** Quickly explore common quantum states such as |0⟩, |1⟩, |+⟩, and |−⟩.
+- **Automatic Normalization:** Normalize valid quantum states automatically.
+- **Measurement Probabilities:** Calculate outcome probabilities using the Born rule.
+- **Bloch Sphere Visualization:** Explore the geometric representation of a single-qubit state.
+- **Quantum Gates:** Apply I, X, Y, Z, H, S, and T gates.
+- **Measurement Simulator:** Run repeated measurements and compare simulated frequencies with theoretical probabilities.
+- **Learning Section:** Explore introductory concepts in single-qubit quantum mechanics.
+
+## 🧮 Mathematical Background
+
+A single-qubit pure state is represented as:
+
+\[
+|\psi\rangle = \alpha|0\rangle+\beta|1\rangle
+\]
+
+Where α and β are complex probability amplitudes.
+
+**Normalization condition:**
+
+\[
+|\alpha|^2+|\beta|^2=1
+\]
+
+**Born rule:**
+
+\[
+P(0)=|\alpha|^2
+\]
+
+\[
+P(1)=|\beta|^2
+\]
+
+**Quantum gate operation:**
+
+\[
+|\psi'\rangle=U|\psi\rangle
+\]
+
+**Bloch sphere coordinates:**
+
+\[
+x=2\operatorname{Re}(\alpha^*\beta)
+\]
+
+\[
+y=2\operatorname{Im}(\alpha^*\beta)
+\]
+
+\[
+z=|\alpha|^2-|\beta|^2
+\]
+
+## 🖥️ Screenshots
+
+Screenshots of the application will be added here.
+
+Suggested screenshots:
+- Qubit state configuration and Bloch sphere
+- Quantum gate operations
+- Measurement simulation results
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| NumPy | Quantum state mathematics and simulation |
+| Matplotlib | Data visualization |
+| Streamlit | Interactive web interface |
+| pytest | Automated testing |
+| flake8 | Code quality and style checks |
+
+## 🚀 Installation and Setup
+
+**Requirements:** Python 3.11 or newer.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ankith0903/quantum-state-visualizer.git
+```
+
+Navigate into the project:
+
+```bash
+cd quantum-state-visualizer
+```
+
+Create a virtual environment:
+
+```bash
+py -m venv .venv
+```
+
+Activate it on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## ▶️ Run the Application
+
+Start the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+Open the local address displayed in your terminal, usually:
+
+```text
+http://localhost:8501
+```
+
+## 🧪 Testing
+
+Install development dependencies:
+
+```bash
+pip install -r requirements-dev.txt
+```
+
+Run automated tests:
+
+```bash
+pytest
+```
+
+Check code style:
+
+```bash
+flake8
+```
+
+## 📁 Project Structure
+
+```text
+quantum-state-visualizer/
+│
+├── app.py
+│
+├── quantum/
+│   ├── states.py
+│   ├── gates.py
+│   ├── measurements.py
+│   └── bloch_sphere.py
+│
+├── components/
+│   ├── visualizations.py
+│   ├── formatting.py
+│   ├── learn.py
+│   └── theme.py
+│
+├── tests/
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── requirements.txt
+├── requirements-dev.txt
+├── pytest.ini
+├── README.md
+└── LICENSE
+```
+
+## ⚠️ Current Limitations
+
+- Supports single-qubit pure states only.
+- Does not currently support entanglement or mixed states.
+- Does not simulate quantum noise.
+- Bloch sphere rotation is controlled using sliders rather than direct dragging.
+- Measurement is simulated using classical pseudo-random sampling.
+
+## 🔭 Future Improvements
+
+- Support for multiple consecutive quantum gates.
+- Arbitrary rotation gates (Rx, Ry, Rz).
+- Measurement in X and Y bases.
+- Two-qubit systems and entanglement visualization.
+- Quantum noise simulation.
+- Integration with quantum computing frameworks.
+
+## 📜 License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+---
+
+**Built as an educational project exploring the foundations of quantum computing.**
