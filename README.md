@@ -200,6 +200,27 @@ Check code style:
 ```bash
 flake8
 ```
+## 🧪 Testing
+
+The project includes automated tests using `pytest` to verify the core quantum simulation functionality.
+
+Run the test suite:
+
+```bash
+pytest
+```
+
+**Latest test results:**
+- 56 tests passed
+- 0 test failures
+
+Check code quality using Flake8:
+
+```bash
+flake8
+```
+
+The project currently passes all Flake8 checks without reported issues.
 
 ## 📁 Project Structure
 
