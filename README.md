@@ -82,6 +82,46 @@ z=|\alpha|^2-|\beta|^2
 
 ![Measurement Output](screenshots/measurement-output%20graph-view.png)
 
+## 🏗️ Project Architecture
+
+The application is organized into modular components to separate quantum computation logic from the user interface.
+
+```text
+quantum-state-visualizer/
+│
+├── app.py
+├── quantum/
+│   ├── states.py
+│   ├── gates.py
+│   ├── measurements.py
+│   └── bloch_sphere.py
+│
+├── components/
+│   ├── visualizations.py
+│   ├── formatting.py
+│   ├── learn.py
+│   └── theme.py
+│
+├── tests/
+│   ├── test_states.py
+│   ├── test_gates.py
+│   ├── test_measurements.py
+│   └── test_bloch_sphere.py
+│
+├── screenshots/
+├── requirements.txt
+└── README.md
+```
+
+### Core Modules
+
+- **states.py:** Handles quantum state representation and normalization.
+- **gates.py:** Implements single-qubit quantum gates.
+- **measurements.py:** Simulates quantum measurement and probabilities.
+- **bloch_sphere.py:** Converts quantum states into Bloch sphere coordinates.
+- **components/:** Contains the application's user-interface and visualization components.
+- **tests/:** Contains automated tests for the quantum computation modules.
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
