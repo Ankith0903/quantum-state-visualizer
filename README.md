@@ -1,10 +1,12 @@
 # ⚛️ Quantum State Visualizer
 
-An interactive educational application for exploring **single-qubit quantum states**, quantum gates, measurement probabilities, and the Bloch sphere.
+An interactive educational application for exploring single-qubit quantum states, quantum gates, Bloch sphere visualization, and quantum measurement using Python and Streamlit.
 
-Built using Python, NumPy, Matplotlib, and Streamlit.
-
-> **Note:** This project performs classical simulations of quantum systems. It does not execute circuits on real quantum hardware.
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
+![NumPy](https://img.shields.io/badge/Library-NumPy-013243)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 ## ✨ Features
 
@@ -62,15 +64,23 @@ y=2\operatorname{Im}(\alpha^*\beta)
 \[
 z=|\alpha|^2-|\beta|^2
 \]
-
 ## 🖥️ Screenshots
 
-Screenshots of the application will be added here.
+### 1. Qubit State Configuration and Bloch Sphere
 
-Suggested screenshots:
-- Qubit state configuration and Bloch sphere
-- Quantum gate operations
-- Measurement simulation results
+![Qubit State View](screenshots/state-view.png)
+
+### 2. Quantum Gate Operations
+
+![Quantum Gate Graph](screenshots/gates-graph%20output-view.png)
+
+![Gate Input and Output Values](screenshots/gates-input-output-values--view.png)
+
+### 3. Measurement Simulation
+
+![Measurement Input](screenshots/measurement-input-view.png)
+
+![Measurement Output](screenshots/measurement-output%20graph-view.png)
 
 ## 🛠️ Technologies Used
 
